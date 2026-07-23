@@ -1,0 +1,50 @@
+/* Auth / Login Page */
+.left-panel {
+    background: linear-gradient(135deg, #0d6efd, #198754);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero {
+    max-width: 420px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: .9;
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 430px;
+}
+
+.logo {
+    font-size: 60px;
+    color: #25D366;
+}
+
+.form-control {
+    height: 48px;
+    border-radius: 10px;
+}
+
+.input-group-text {
+    background: white;
+    cursor: pointer;
+}
+
+.btn {
+    height: 48px;
+    border-radius: 10px;
+    font-weight: 600;
+}

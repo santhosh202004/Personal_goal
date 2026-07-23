@@ -1,0 +1,21 @@
+/* Dashboard Layout */
+.wrapper {
+    display: flex;
+}
+
+/* Main */
+.main {
+    margin-left: 260px;
+    width: 100%;
+    transition: .3s;
+}
+
+.main.expand {
+    margin-left: 80px;
+}
+
+/* Content */
+.content {
+    padding: 30px;
+    min-height: calc(100vh - 70px);
+}

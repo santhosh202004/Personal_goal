@@ -1,0 +1,38 @@
+/* Dashboard Cards */
+.dashboard-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border: 1px solid #edf0f4;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+}
+
+.card-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.card-content h6 {
+    color: #6c757d;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.card-content h2 {
+    margin-bottom: 8px;
+    font-weight: 700;
+}

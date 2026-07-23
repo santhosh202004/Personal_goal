@@ -1,0 +1,86 @@
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    background: #fff;
+    height: 100vh;
+    border-right: 1px solid #e9ecef;
+    transition: .3s;
+    position: fixed;
+    overflow: hidden;
+}
+
+.sidebar.collapsed {
+    width: 80px;
+}
+
+.sidebar .logo {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 24px;
+    color: #25D366;
+    font-weight: 700;
+}
+
+.sidebar .logo span {
+    transition: .3s;
+}
+
+.sidebar.collapsed .logo span {
+    display: none;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 12px;
+    margin: 0;
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: rgba(44, 56, 74, 0.681);
+    font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar li:hover {
+    background: rgba(44, 56, 74, 0.05);
+    color: rgba(44, 56, 74, 0.95);
+}
+
+.sidebar li.active {
+    background: rgba(50, 31, 219, 0.08);
+    /* Light tint of CoreUI primary blue */
+    color: #321fdb;
+    /* CoreUI Primary Color */
+}
+
+.sidebar li i {
+    width: 22px;
+    text-align: center;
+    font-size: 20px;
+    color: inherit;
+    transition: color 0.2s;
+}
+
+.sidebar li.active i {
+    color: #321fdb;
+}
+
+.sidebar hr {
+    margin: 15px 0;
+}
+
+.sidebar.collapsed li span {
+    display: none;
+}
